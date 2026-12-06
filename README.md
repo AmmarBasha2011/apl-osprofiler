@@ -24,7 +24,7 @@ pip install osprofiler
 
 ## الكلمات اللي بتضيفها
 
-**117 عنصراً عربياً** (الدوال: 109، الثوابت: 8).
+**115 عنصراً عربياً** (الدوال: 107، الثوابت: 8).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -60,8 +60,6 @@ pip install osprofiler
 | `وسبروفيلير_دريفيرس_سقلالتشيمي_دريفير_SQL_التشيمي_دريفير_جلب_ريبورت` | `osprofiler.drivers.sqlalchemy_driver.SQLAlchemyDriver.get_report` | دالة |
 | `وسبروفيلير_دريفيرس_سقلالتشيمي_دريفير_SQL_التشيمي_دريفير_قائمة_تراسيس` | `osprofiler.drivers.sqlalchemy_driver.SQLAlchemyDriver.list_traces` | دالة |
 | `وسبروفيلير_دريفيرس_سقلالتشيمي_دريفير_SQL_التشيمي_دريفير_نوتيفي` | `osprofiler.drivers.sqlalchemy_driver.SQLAlchemyDriver.notify` | دالة |
-| `وسبروفيلير_دريفيرس_سقلالتشيمي_موديلس_أساس` | `osprofiler.drivers.sqlalchemy.models.Base` | دالة |
-| `وسبروفيلير_دريفيرس_سقلالتشيمي_موديلس_بيانات` | `osprofiler.drivers.sqlalchemy.models.Data` | دالة |
 | `وسبروفيلير_دريفيرس_لوجينسيغت_سجل_ينسيغت_دريفير` | `osprofiler.drivers.loginsight.LogInsightDriver` | دالة |
 | `وسبروفيلير_دريفيرس_لوجينسيغت_سجل_ينسيغت_دريفير_جلب_اسم` | `osprofiler.drivers.loginsight.LogInsightDriver.get_name` | دالة |
 | `وسبروفيلير_دريفيرس_لوجينسيغت_سجل_ينسيغت_دريفير_جلب_ريبورت` | `osprofiler.drivers.loginsight.LogInsightDriver.get_report` | دالة |
