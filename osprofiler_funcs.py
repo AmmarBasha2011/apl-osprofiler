@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة osprofiler لـ APL.
 
-مكتبة osprofiler للغة APL.
+مكتبة osprofiler — مكتبة osprofiler للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية osprofiler، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -41,8 +41,6 @@ OSPROFILER_FUNCS = {
     "وسبروفيلير_دريفيرس_سقلالتشيمي_دريفير_SQL_التشيمي_دريفير_جلب_ريبورت": "osprofiler.drivers.sqlalchemy_driver.SQLAlchemyDriver.get_report",
     "وسبروفيلير_دريفيرس_سقلالتشيمي_دريفير_SQL_التشيمي_دريفير_قائمة_تراسيس": "osprofiler.drivers.sqlalchemy_driver.SQLAlchemyDriver.list_traces",
     "وسبروفيلير_دريفيرس_سقلالتشيمي_دريفير_SQL_التشيمي_دريفير_نوتيفي": "osprofiler.drivers.sqlalchemy_driver.SQLAlchemyDriver.notify",
-    "وسبروفيلير_دريفيرس_سقلالتشيمي_موديلس_أساس": "osprofiler.drivers.sqlalchemy.models.Base",
-    "وسبروفيلير_دريفيرس_سقلالتشيمي_موديلس_بيانات": "osprofiler.drivers.sqlalchemy.models.Data",
     "وسبروفيلير_دريفيرس_لوجينسيغت_سجل_ينسيغت_دريفير": "osprofiler.drivers.loginsight.LogInsightDriver",
     "وسبروفيلير_دريفيرس_لوجينسيغت_سجل_ينسيغت_دريفير_جلب_اسم": "osprofiler.drivers.loginsight.LogInsightDriver.get_name",
     "وسبروفيلير_دريفيرس_لوجينسيغت_سجل_ينسيغت_دريفير_جلب_ريبورت": "osprofiler.drivers.loginsight.LogInsightDriver.get_report",
@@ -131,12 +129,12 @@ OSPROFILER_CONSTS = {
     "وسبروفيلير_ويب_X_TRACE_INFO": "osprofiler.web.X_TRACE_INFO",
 }
 
-IMPORT_MODULES = ['osprofiler', 'osprofiler.cmd.cliutils', 'osprofiler.cmd.commands', 'osprofiler.cmd.shell', 'osprofiler.drivers.base', 'osprofiler.drivers.elasticsearch_driver', 'osprofiler.drivers.jaeger', 'osprofiler.drivers.loginsight', 'osprofiler.drivers.messaging', 'osprofiler.drivers.mongodb', 'osprofiler.drivers.otlp', 'osprofiler.drivers.redis_driver', 'osprofiler.drivers.sqlalchemy.models', 'osprofiler.drivers.sqlalchemy_driver', 'osprofiler.exc', 'osprofiler.initializer', 'osprofiler.notifier', 'osprofiler.opts', 'osprofiler.profiler', 'osprofiler.requests', 'osprofiler.sqlalchemy', 'osprofiler.web']
+IMPORT_MODULES = ['osprofiler', 'osprofiler.cmd.cliutils', 'osprofiler.cmd.commands', 'osprofiler.cmd.shell', 'osprofiler.drivers.base', 'osprofiler.drivers.elasticsearch_driver', 'osprofiler.drivers.jaeger', 'osprofiler.drivers.loginsight', 'osprofiler.drivers.messaging', 'osprofiler.drivers.mongodb', 'osprofiler.drivers.otlp', 'osprofiler.drivers.redis_driver', 'osprofiler.drivers.sqlalchemy_driver', 'osprofiler.exc', 'osprofiler.initializer', 'osprofiler.notifier', 'osprofiler.opts', 'osprofiler.profiler', 'osprofiler.requests', 'osprofiler.sqlalchemy', 'osprofiler.web']
 IMPORT_CHECK = r"(?<![\w.])(?:osprofiler)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 OSPROFILER_HELP = [
-    "# osprofiler - مكتبة osprofiler للغة APL",
+    "# osprofiler - مكتبة osprofiler — مكتبة osprofiler للغة APL للغة APL",
 ]
 
 _OSPROFILER_TOKEN = re.compile(
