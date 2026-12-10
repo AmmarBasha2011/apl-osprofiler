@@ -3,7 +3,7 @@
  "package": "osprofiler",
  "version": "1.0.0",
  "title": "مكتبة osprofiler للغة APL",
- "description": "مكتبة osprofiler للغة APL. كلمات عربية للغة APL تلف حزمة osprofiler.",
+ "description": "تتبّع أداء خدمات OpenStack بأسماء عربية: المقاطع والتتبّعات والسائقون.",
  "entry": "osprofiler_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
